@@ -128,13 +128,6 @@ This was submitted as a group final-year project by:
 
 **Guide:** Mrs. Renuka C, Assistant Professor, Department of Electronics & Communication Engineering, Maharaja Institute of Technology Mysore.
 
-## Notes
-
-- The images in this repository are cropped from the team's submitted project report.
-- The firmware file is an extracted reference transcription of Appendix C, not a compile-tested release.
-- Do not publish Wi-Fi passwords, Blynk authentication tokens, or other credentials. Keep real credentials out of Git and use placeholders or a private configuration file excluded by `.gitignore`.
-- If you extend this project, consider adding a verified firmware `.ino`, wiring photographs, a bill of materials, and a short demonstration video.
-
 ## Academic reference
 
 Project report: *Hydroponics System for IoT Based Farming*, Department of Electronics and Communication Engineering, Maharaja Institute of Technology Mysore, 2024–2025.
