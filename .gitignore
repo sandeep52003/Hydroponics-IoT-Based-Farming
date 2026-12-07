@@ -1,0 +1,7 @@
+*.hex
+*.bin
+.vscode/
+.DS_Store
+Thumbs.db
+secrets.h
+config.h
