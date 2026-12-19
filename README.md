@@ -80,7 +80,7 @@ The controller initializes the sensors and connectivity, reads environmental dat
 
 ## Pin configuration
 
-The report's appendix lists the following ESP8266 connections:
+The current firmware file, `firmware/Hydroponics_IoT.ino`, configures the following ESP8266 connections (these differ from the pin mapping printed in the original report):
 
 | ESP8266 pin | Connected component | Function |
 |---|---|---|
@@ -89,10 +89,10 @@ The report's appendix lists the following ESP8266 connections:
 | D7 | LED relay input | Grow-light control |
 | D8 | Fan relay input | Cooling-fan control |
 | D3 | Pump relay input | Circulation-pump control |
-| GPIO2 / SDA | I2C LCD | I2C data |
-| GPIO0 / SCL | I2C LCD | I2C clock |
+| D2 / GPIO4 | I2C LCD SDA | I2C data |
+| D1 / GPIO5 | I2C LCD SCL | I2C clock |
 
-**Wiring note:** Verify the board's pin labels, LCD I2C mapping, supply voltages, relay trigger polarity, and common-ground arrangement before powering the circuit. The report contains both explanatory sections and an appendix; use the actual assembled circuit and firmware as the final authority.
+**Wiring and safety note:** The firmware assumes active-LOW relay inputs and uses D3/GPIO0 and D8/GPIO15, which are ESP8266 boot-strapping pins. Confirm that the relay board does not interfere with boot levels. Verify board pin labels, LCD I2C mapping, supply voltages, relay trigger polarity, and common ground before powering the circuit. Do not connect mains-powered loads until the circuit has been checked by a qualified person.
 
 ## Repository contents
 
