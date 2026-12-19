@@ -114,7 +114,7 @@ Hydroponics-IoT-GitHub/
 │   ├── hydroponics-prototype.png
 │   └── blynk-monitoring-control.png
 └── firmware/
-    └── appendix-c-code-reference.txt
+    └── Hydroponics_IoT.ino
 ```
 
 ## Team
